@@ -4,7 +4,8 @@ local TDS = loadstring(game:HttpGet("https://getaether.cc/loader.lua"))()
 task.wait(5)
 TDS:Loadout("Gatling Gun", "Mortar", "Trapper", "Turret", "DJ Booth")
 TDS:Mode("Frost")
-TDS:GameInfo("Lay By", {HiddenEnemies = true, Glass = true, SpeedyEnemies = true, Limitation = true, Committed = true, Fog = true, ExplodingEnemies = true, Quarantine = true})
+TDS:GameInfo("Lay By", {
+TDS:GameInfo("Lay By", {Glass = true, ExplodingEnemies = true, Limitation = true, Committed = true, Quarantine = true, HiddenEnemies= true})
 
 TDS:Place("Trapper", 4.6980438232421875, 242.99996948242188, 234.81932067871094, true)
 TDS:Ready()
